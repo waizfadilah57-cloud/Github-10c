@@ -4,13 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        body {
+            display: block;
+            justify-items: center;
+            align-items: center;
+        }
+        .kotak  {
+            width: 150px; 
+            height: 150px;
+            border: 2px solid rgb(0, 0, 0);
+            background-color:gray ;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+        }
+
+        .container { 
+            display: flex;
+            width: 500px;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            gap: 10px;
+        }
+        
+    </style>
 </head>
 <body>
-    <center>
-    <marquee>
-    <h1>Welcome Guys</h1>
-    </marquee>
-    </center>
+    <h1>Tic Tac Toe</h1>
+    <div class="container">
+    <div class="kotak" >kotak1</div>
+    <div class="kotak">kotak 2</div>
+    <div class="kotak">kotak 3</div>
+    <div class="kotak">kotak 4</div>
+    <div class="kotak">kotak 5</div>
+    <div class="kotak">kotak 6</div>
+    <div class="kotak">kotak 7</div>
+    <div class="kotak">kotak 8</div>
+    <div class="kotak">kotak 9</div>
+    </div>
+
     
 </body>
 </html>
